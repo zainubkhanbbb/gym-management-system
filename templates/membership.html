@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>FitZone Gym - Membership</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<header>
+  <nav>
+    <a href="{{ url_for('home') }}">Home</a>
+    <a href="{{ url_for('about') }}">About Us</a>
+    <a href="{{ url_for('membership') }}">Membership</a>
+  </nav>
+</header>
+<main>
+<h1>Membership Plans</h1>
+<table><tr><th>Plan</th><th>Monthly Fee</th><th>Services</th></tr>
+<tr><td>Basic</td><td>Rs. 3,000</td><td>Gym floor access</td></tr>
+<tr><td>Standard</td><td>Rs. 5,000</td><td>Gym floor and group classes</td></tr>
+<tr><td>Premium</td><td>Rs. 8,000</td><td>All services and personal trainer</td></tr></table>
+</main>
+<footer>FitZone Gym</footer>
+</body>
+</html>
